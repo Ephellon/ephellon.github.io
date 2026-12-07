@@ -23,10 +23,10 @@
             --bg: #0f172a;
             --card-bg: #1e293b;
             --text-main: #f8fafc;
-            --text-muted: #94a3b8;
+            --text-muted: #cbd5e1;
             --accent: #60a5fa;
             --accent-soft: #1e293b;
-            --border: #334155;
+            --border: #475569;
         }
 
         * { box-sizing: border-box; }
@@ -37,6 +37,11 @@
             line-height: 1.6;
             margin: 0;
             display: flex;
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+
+        * {
+            transition: background-color 0.5s ease, border-color 0.5s ease, color 0.5s ease;
         }
 
         /* Sidebar Navigation */
