@@ -1,0 +1,20 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\web.to.plex
+description: Web-to-Plex browser-extension companion site (PWA with service worker + plugins).
+---
+
+## Subfolders
+* [[js]] | [[css]] | [[img]]
+> Scripts, styles, and images.
+* [[plugins]] | [[scripts]] | [[plex.it]] | [[no.server]]
+> Extension plugins, helper scripts, Plex integration, and no-server fallback.
+
+## Files
+* index.html | login.html | blank.html
+> Main page, login flow, and blank/redirect page.
+* manifest.json
+> Extension/PWA manifest.
+* service-worker.js
+> PWA service worker.
+* update.json | update.xml
+> Extension auto-update descriptors.

@@ -1,0 +1,16 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\Paramour
+description: "Paramour" editor/app subsite bundling CodeMirror and related UI modules.
+---
+
+## Subfolders
+* [[js]] | [[css]] | [[images]]
+> Core scripts, styles, and images.
+* [[codemirror]] | [[prettyprint]] | [[comments]] | [[get-suggestions]] | [[extras]] | [[jsi18n]] | [[mst]]
+> Vendored editor, syntax, comments, suggestions, i18n, and template modules.
+
+## Files
+* index.html
+> Paramour app page.
+* README.md | changelog.md
+> Project overview and version history.

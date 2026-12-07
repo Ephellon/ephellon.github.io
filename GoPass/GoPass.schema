@@ -1,0 +1,16 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\GoPass
+description: GoPass PWA subsite — password app landing with installable manifest.
+---
+
+## Subfolders
+* [[html]] | [[img]]
+> Supporting HTML fragments and images.
+
+## Files
+* index.html | download.html
+> App entry page and download/install page.
+* manifest.json
+> PWA manifest (installable app metadata).
+* logo.png | splash.png
+> App icon and splash screen art.

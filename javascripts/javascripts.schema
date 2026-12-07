@@ -1,0 +1,10 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\javascripts
+description: Shared top-level site scripts (theme/vendor helpers).
+---
+
+## Files
+* modernizr.js
+> Feature-detection library.
+* headsmart.min.js | main.js
+> Site theme helper and small entry script.

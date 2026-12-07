@@ -1,0 +1,12 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\Designer
+description: Static "Designer" project subsite (single-page app with assets).
+---
+
+## Subfolders
+* [[css]] | [[js]] | [[img]]
+> Styles, scripts, and images for the page.
+
+## Files
+* index.html
+> The Designer app/landing page.

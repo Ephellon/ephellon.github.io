@@ -1,0 +1,18 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\dig.sys
+description: "Digital Sissy" TTRPG design-preview site — React/Babel-from-CDN single design canvas.
+---
+
+## Subfolders
+* [[art]] | [[uploads]] | [[episodes]] | [[docs]]
+> Artwork, uploaded images, episode content, and documentation.
+* [[.claude]]
+> Claude Code project config (tooling, not site content).
+
+## Files
+* index.html
+> Entry page; loads React + Babel from CDN, no build step.
+* design-canvas.jsx | tweaks-panel.jsx | image-slot.js
+> Canvas renderer, tweaks UI panel, and image-slot logic.
+* README.md
+> Project overview and GitHub Pages hosting notes.

@@ -1,0 +1,18 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\Mio
+description: "Mio" cryptographic signing demo subsite with supporting modules and docs.
+---
+
+## Subfolders
+* [[js]] | [[css]]
+> Scripts and styles for the demo.
+* [[com]] | [[dec]] | [[mst]] | [[sign]]
+> Mio module/data directories (signing pipeline internals).
+* [[images]] | [[img]]
+> Figure assets (e.g. complexity equation images).
+
+## Files
+* index.html
+> Mio demo page.
+* complexity.md | demo-readme.md
+> Notes on Mio.sign difficulty and demo usage.

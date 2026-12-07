@@ -1,0 +1,8 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\r1
+description: "r1" area; currently hosts one app, a black-screen monitor.
+---
+
+## Subfolders
+* [[black-screen-monitor]]
+> Black-screen monitor app (index/install pages, main.js, style.css).

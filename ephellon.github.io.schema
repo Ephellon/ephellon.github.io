@@ -1,0 +1,31 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io
+description: Personal GitHub Pages site hosting multiple web apps/tools and landing pages.
+github: https://github.com/Ephellon/ephellon.github.io.git
+---
+
+## Subfolders
+* [[TTVAuth]] | [[ttv-tools]]
+> Twitch (TTV) authentication and tools app.
+* [[web.to.plex]]
+> Web-to-Plex browser extension / web companion.
+* [[GoPass]] | [[gopass-sm]] | [[gopass-sm-old]]
+> GoPass password-related app and its variants.
+* [[Designer]] | [[Foodie]] | [[Mio]] | [[Paramour]] | [[r1]]
+> Individual project/app subsites.
+* [[als]] | [[api_v3]] | [[dig.sys]] | [[mr]] | [[nunya]] | [[push.pellet]]
+> Additional app/data subdirectories.
+* [[javascripts]] | [[fonts]]
+> Shared site scripts and web fonts.
+
+## Files
+* index.html
+> Site landing page.
+* Web-to-Plex.html | TTV-Tools.html | Designer.html | Digital-Sissy.html | Game-Store-Catalog.html
+> Top-level landing/launcher pages for individual projects.
+* colors_and_type.css
+> Shared color and typography stylesheet.
+* plex.it.js
+> Web-to-Plex supporting script.
+* params.json | crossdomain.xml | .nojekyll
+> Pages config: build params, Flash crossdomain policy, Jekyll opt-out.

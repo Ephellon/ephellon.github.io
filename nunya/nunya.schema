@@ -1,0 +1,14 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\nunya
+description: Bundled Plex-style web app (large vendored build + loader).
+---
+
+## Files
+* index.html | loader.html
+> App entry and loader pages.
+* plex.main.js | webpackJsonp.js
+> Main app bundle (~3 MB) and webpack runtime.
+* plex.css | glyphicons.css | glyphicons.ttf
+> App styles and icon font.
+* plex.noise.png
+> Background texture asset.

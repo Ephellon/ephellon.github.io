@@ -1,0 +1,14 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\gopass-sm
+description: GoPass remake (CodePen-sourced) — main container variant.
+---
+
+## Subfolders
+* [[js]] | [[css]] | [[img]]
+> Scripts, styles, and images.
+
+## Files
+* index.html
+> Main GoPass container page.
+* README.txt | license.txt
+> CodePen origin note and license.

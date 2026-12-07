@@ -1,0 +1,16 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\mr
+description: "Morning Report" app — spreadsheet-driven tool with e/x variants, built on SheetJS.
+---
+
+## Files
+* index.html | mr.css | mr.js
+> Base Morning Report page, styles, and logic.
+* mre.html | mre.css | mre.js
+> "mre" variant of the app.
+* mrx.html | mrx.css | mrx.js
+> "mrx" variant of the app.
+* xlsx.js
+> Vendored SheetJS (XLSX parse/write) library.
+* README.md | LICENSE | Morning Report Changes.jse
+> SheetJS API cheatsheet, license, and change notes.

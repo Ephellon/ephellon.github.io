@@ -1,0 +1,8 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\api_v3
+description: API v3 area; currently only hosts an editor subsite.
+---
+
+## Subfolders
+* [[editor]]
+> The editor app contents.

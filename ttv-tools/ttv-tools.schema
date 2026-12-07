@@ -1,0 +1,10 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\ttv-tools
+description: Twitch (TTV) Tools support assets — config and ad-banner styling.
+---
+
+## Files
+* ad-banners.css
+> Styles for ad-banner elements.
+* global.config
+> Global configuration for the TTV Tools app.

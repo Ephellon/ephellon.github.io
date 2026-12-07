@@ -1,0 +1,14 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\als
+description: Standalone single-page app ("als") with a sortable UI over a video background.
+---
+
+## Files
+* index.html | index.css | index.js
+> Page, styles, and app logic.
+* sortable.js
+> Sortable/drag library used by the UI.
+* MQ-9_Reaper.mp4 | background.jpg
+> Background video and image.
+* Roobert.woff2 | Roobert-Bold.woff2
+> Local web fonts.

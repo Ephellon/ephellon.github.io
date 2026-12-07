@@ -1,0 +1,14 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\gopass-sm-old
+description: Older/archived GoPass-sm variant (large single-file build).
+---
+
+## Subfolders
+* [[js]] | [[css]] | [[img]]
+> Scripts, styles, and images.
+
+## Files
+* index.html
+> Prior GoPass page (~100 KB single file).
+* README.md | license.txt
+> Brief note and license.

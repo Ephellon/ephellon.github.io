@@ -1,0 +1,8 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\TTVAuth
+description: Twitch (TTV) OAuth auth-handoff page; single HTML entry only.
+---
+
+## Files
+* index.html
+> Twitch authentication landing/redirect page.

@@ -1,0 +1,12 @@
+---
+folder: C:\Users\ephel\Development\ephellon.github.io\fonts
+description: Shared web-font assets for the site (multiple formats per family).
+---
+
+## Files
+* opensans-*-webfont.{eot,svg,ttf,woff}
+> Open Sans family (regular/bold/italic/extrabold) in legacy + web formats.
+* humming.{otf,ttf,woff,woff2}
+> "Humming" display font across formats.
+* engschrift-caps.{ttf,woff}
+> Engschrift caps font.
