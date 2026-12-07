@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Center | Ephellon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f9fafb;
+            --card-bg: #ffffff;
+            --text-main: #1f2937;
+            --text-muted: #6b7280;
+            --accent: #2563eb;
+            --accent-soft: #eff6ff;
+            --border: #e5e7eb;
+            --radius: 12px;
+        }
+
+        [data-theme="dark"] {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #60a5fa;
+            --accent-soft: #1e293b;
+            --border: #334155;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 280px;
+            height: 100vh;
+            background: var(--card-bg);
+            border-right: 1px solid var(--border);
+            position: fixed;
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .theme-toggle {
+            cursor: pointer;
+            background: var(--border);
+            border: none;
+            border-radius: 20px;
+            padding: 8px 16px;
+            font-family: inherit;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-main);
+            transition: 0.2s;
+            align-self: flex-start;
+        }
+
+        .theme-toggle:hover {
+            opacity: 0.8;
+        }
+
+        .nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-links li {
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 500;
+            transition: 0.2s;
+            display: block;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 280px;
+            padding: 4rem 10%;
+            max-width: 1200px;
+        }
+
+        header {
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.025em;
+        }
+
+        .intro {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        section {
+            margin-bottom: 5rem;
+            scroll-margin-top: 4rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        /* TL;DR Card */
+        .tldr-card {
+            background: var(--accent-soft);
+            border-left: 4px solid var(--accent);
+            padding: 1.5rem;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin-bottom: 2rem;
+        }
+
+        .tldr-card strong {
+            color: var(--accent);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .tldr-text {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--text-main);
+        }
+
+        /* Content Styling */
+        .legal-text {
+            background: var(--card-bg);
+            padding: 2rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            font-size: 0.95rem;
+            color: #374151;
+        }
+
+        .legal-text p {
+            margin-bottom: 1rem;
+        }
+
+        .code-block {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            background: #f4f4f5;
+            padding: 1.5rem;
+            border-radius: 8px;
+            white-space: pre-wrap;
+            border: 1px solid var(--border);
+            color: #4b5563;
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+            main { margin-left: 0; padding: 2rem 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="brand">Ephellon Grey</div>
+        <button id="theme-toggle" class="theme-toggle">Switch Theme</button>
+        <ul class="nav-links">
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#tos">Terms of Service</a></li>
+            <li><a href="#license">Software License</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <header>
+            <h1>Legal Center</h1>
+            <p class="intro">Transparency and trust are fundamental. Below you will find our commitment to your data, your usage, and our software.</p>
+        </header>
+
+        <!-- Privacy Policy -->
+        <section id="privacy">
+            <h2>Privacy Policy</h2>
+            <div class="tldr-card">
+                <strong>TL;DR</strong>
+                <div class="tldr-text">Your data stays on your machine. We don't sell it, and we won't move it without asking you first.</div>
+            </div>
+            <div class="legal-text">
+                <p><strong>Credentials:</strong> Your credentials will never be shared with outside sources without express permission (i.e., a prompt will appear).</p>
+                <p><strong>Sharing:</strong> To help connect you to better services, we may send generic (publicly available) data on your behalf.</p>
+                <p><strong>Usage/Stats:</strong> Data about your usage will not be stored outside your machine.</p>
+            </div>
+        </section>
+
+        <!-- Terms of Service -->
+        <section id="tos">
+            <h2>Terms of Service</h2>
+            <div class="tldr-card">
+                <strong>TL;DR</strong>
+                <div class="tldr-text">Use the software as-is. Be respectful. Don't use it for illegal activities. We aren't liable for damages.</div>
+            </div>
+            <div class="legal-text">
+                <p><strong>1. Acceptance:</strong> By using Ephellon's software or services, you agree to these terms. If you disagree, please discontinue use immediately.</p>
+                <p><strong>2. User Conduct:</strong> You agree not to use the software for any purpose that violates local, state, or international laws. You may not attempt to disrupt the services or reverse-engineer the software in a manner that violates the provided license.</p>
+                <p><strong>3. Limitation of Liability:</strong> The software is provided without warranty. In no event shall Ephellon be liable for any damages (including loss of data) arising out of the use or inability to use the software.</p>
+                <p><strong>4. Modifications:</strong> We reserve the right to modify these terms at any time. Continued use of the software constitutes acceptance of new terms.</p>
+            </div>
+        </section>
+
+        <!-- License -->
+        <section id="license">
+            <h2>Software License</h2>
+            <div class="tldr-card">
+                <strong>TL;DR</strong>
+                <div class="tldr-text">Free to use, copy, modify, and distribute. Just keep the original copyright notice intact.</div>
+            </div>
+            <div class="legal-text">
+                <p>This software is distributed under a permissive license. Full text below:</p>
+                <div class="code-block">
+Copyright (c) 2015–2026 - Ephellon Grey and sub-pages.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const toggle = document.getElementById('theme-toggle');
+        const root = document.documentElement;
+
+        const getTheme = () => {
+            const saved = localStorage.getItem('theme');
+            if (saved) return saved;
+            return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        };
+
+        const setTheme = (theme) => {
+            root.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+            toggle.textContent = theme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
+        };
+
+        toggle.addEventListener('click', () => {
+            const current = root.getAttribute('data-theme') || getTheme();
+            setTheme(current === 'dark' ? 'light' : 'dark');
+        });
+
+        setTheme(getTheme());
+    </script>
+</body>
+</html>
