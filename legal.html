@@ -171,7 +171,7 @@
             border: 1px solid var(--border);
             border-radius: var(--radius);
             font-size: 0.95rem;
-            color: #374151;
+            color: var(--text-muted);
         }
 
         .legal-text p {
@@ -252,7 +252,7 @@
             <div class="legal-text">
                 <p>This software is distributed under a permissive license. Full text below:</p>
                 <div class="code-block">
-Copyright (c) 2015–2026 - Ephellon Grey and sub-pages.
+Copyright (c) 2015–<span id="current-year">2026</span> - Ephellon Grey and sub-pages.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -265,8 +265,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     </main>
 
     <script>
-        const toggle = document.getElementById('theme-toggle');
         const root = document.documentElement;
+        const toggle = document.getElementById('theme-toggle');
 
         const getTheme = () => {
             const saved = localStorage.getItem('theme');
@@ -286,6 +286,10 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         });
 
         setTheme(getTheme());
+
+        const currYear = document.getElementById('current-year');
+
+        currYear.setHTML((new Date).getFullYear());
     </script>
 </body>
 </html>
