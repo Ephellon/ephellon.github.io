@@ -3372,7 +3372,9 @@ exports.resolve = function(path) {
         if (part === "." || (part === "" && index !== 0 && index !== parts.length - 1)) {
             continue;
         } else if (part === "..") {
-            result.pop();
+            if (result.length > 0) {
+                result.pop();
+            }
         } else {
             result.push(part);
         }
@@ -3467,6 +3469,9 @@ exports.extend = function() {
     var result = {}, i, attr;
     for (i = 0; i < arguments.length; i++) { // arguments is not enumerable in some browsers
         for (attr in arguments[i]) {
+            if (attr === "__proto__" || attr === "constructor" || attr === "prototype") {
+                continue;
+            }
             if (Object.prototype.hasOwnProperty.call(arguments[i], attr) && typeof result[attr] === "undefined") {
                 result[attr] = arguments[i][attr];
             }
