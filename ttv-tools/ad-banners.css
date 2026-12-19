@@ -1,28 +1,49 @@
+/* General promos and callouts */
+/* Asset in interact button: hide the button's parent wrapper */
 button[class*="interact"i] [style*="asset"i] < button < 1
+/* Expiring gift callout: hide its 3rd ancestor */
 [class*="gift"i][class*="expir"i][class*="call"i] < 3
+/* Social-share promo: hide its parent */
 [style*="social-shar"i][style*="promo"i] < 1
+/* twitch-web.app link: hide its 5th ancestor */
 [href*="twitch-web.app"i] < 5
+/* Recap link: hide its footer */
 [href*="recap"i] < footer
 
+/* Turbo and ads */
+/* Turbo element itself */
 [class*="turbo"i]
+/* Turbo-ads element: hide 2 levels above its button */
 [style*="turbo-ads"i] < button < 2
+/* Allow-ads link: hide its overlay */
 a[href*="allow-ads"i] < [class*="overlay"i]
+/* Turbo link: hide the player overlay containing it */
 a[href*="turbo"i] < [class*="player"i][class*="overlay"i][class*="darkness"i]
+/* TwitchCon link: hide the upsell footer containing it */
 a[href*="twitchcon"i] < [class*="upsell"i] < footer
 
+/* Subtember */
+/* Subtember element: hide its parent */
 [class*="subtember"i] < 1
+/* Subtember link: hide the parent of its background/gradient ancestor */
 [href*="subtember"i] < :is([class*="background"i], [class*="gradient"i]) < 1
+/* Subtember link: hide 2 levels above its Subtember-styled ancestor */
 [href*="subtember"i] < [style*="subtember"i] < 2
 
+/* Events and overlays */
+/* Tickets link: hide its footer */
 a[href*="tickets"i] < footer
+/* Bonus-round image: hide its bonus-round container */
 img[src*="bonus-round"i] < [class*="bonus-round"i]
 
+/* Sticky footer, ribbon, sponsor, and callout */
+/* Upsell in sticky footer: hide that footer */
 [class*="upsell"i] < footer[id*="sticky"i]
-
+/* Any button in a channel ribbon: hide the ribbon container */
 button < [data-test-selector^="channel"i][data-test-selector*="ribbon"i]
-
+/* Sponsor image: hide the outermost wrapper (image > button > div > div) */
 img[src*="sponsor"i] < button < div[class] < div
-
+/* Sticky twilight footer itself */
 footer[id*="twilight"i][id*="sticky"i]
-
+/* Logo: hide its callout container */
 [class*="logo"i] < [class*="callout"i]
